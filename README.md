@@ -33,6 +33,8 @@ and Claude Code installed.
 
 ```bash
 # 1. Clone the data repo to the fixed absolute path
+#    SSH:                git clone git@github.com:tuan1699/eng-os.git ~/.claude/eng-os
+#    gh / HTTPS:         gh repo clone tuan1699/eng-os ~/.claude/eng-os
 git clone git@github.com:tuan1699/eng-os.git ~/.claude/eng-os
 
 # 2. Register the skill (symlink the skill folder into Claude's skills dir)
